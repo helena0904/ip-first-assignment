@@ -16,32 +16,39 @@
             Helen Tesfaye logo
         </canvas>
 
-        <h1>Helen Tesfaye</h1>
+        <img src="images/photo.jpg"
+             alt="Profile photo of Helen Tesfaye"
+             width="140"
+             height="140">
 
-        <img src="images/photo.jpg" alt="Profile photo of Helen Tesfaye" width="140" height="140">
+        <div class="hero-text">
+            <h1>Helen Tesfaye</h1>
 
-        <p>software developer aspiring ai/ml engineer</p>
-
-        <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">
-            Hire me
-        </button>
-
-        <dialog id="hireDialog">
-            <h2>Available for internships</h2>
-            <p>
-                I am available for internships and freelance web projects from June 2027.
+            <p class="tagline">
+                Software Engineering student exploring backend development and AI/ML while building practical projects.
             </p>
-            <p>
-                <a href="#contact">Send me a message</a>
-                or
-                <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.
-            </p>
-            <button type="button" onclick="document.getElementById('hireDialog').close()">
-                Close
+
+            <button type="button" class="btn"
+                onclick="document.getElementById('hireDialog').showModal()">
+                Hire me
             </button>
-        </dialog>
 
-        <p class="tagline">Software Engineering student exploring backend development and AI/ML while building practical projects</p>
+            <dialog id="hireDialog">
+                <h2>Available for internships</h2>
+                <p>
+                    I am available for internships and freelance web projects from June 2027.
+                </p>
+                <p>
+                    <a href="#contact">Send me a message</a>
+                    or
+                    <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.
+                </p>
+                <button type="button"
+                    onclick="document.getElementById('hireDialog').close()">
+                    Close
+                </button>
+            </dialog>
+        </div>
     </header>
 
     <nav>
@@ -114,10 +121,30 @@
             </ul>
 
             <h3>Skill Levels</h3>
-            <p>HTML <meter min="0" max="100" value="80">80%</meter> 80%</p>
-            <p>Python <meter min="0" max="100" value="70">70%</meter> 70%</p>
-            <p>JavaScript <meter min="0" max="100" low="30" high="70" optimum="90" value="20">20%</meter> 20%</p>
-            <p>CSS <meter min="0" max="100" value="40">40%</meter> 40%</p>
+
+            <p class="skill-row">
+                <span>HTML</span>
+                <meter min="0" max="100" value="80">80%</meter>
+                <span>80%</span>
+            </p>
+
+            <p class="skill-row">
+                <span>Python</span>
+                <meter min="0" max="100" value="70">70%</meter>
+                <span>70%</span>
+            </p>
+
+            <p class="skill-row">
+                <span>JavaScript</span>
+                <meter min="0" max="100" low="30" high="70" optimum="90" value="20">20%</meter>
+                <span>20%</span>
+            </p>
+
+            <p class="skill-row">
+                <span>CSS</span>
+                <meter min="0" max="100" value="40">40%</meter>
+                <span>40%</span>
+            </p>
 
             <canvas id="skillChart" width="300" height="150">
                 Skill levels bar chart
@@ -259,17 +286,24 @@ int main() {
 
         <section id="contact">
             <h2>Contact</h2>
+
             <address>
                 Address:<br>
                 Addis Ababa,<br>
                 Ethiopia
             </address>
 
-            <p>Email: <a href="mailto:helentesfaye9421@gmail.com">helentesfaye9421@gmail.com</a></p>
-            <p>Phone: <a href="tel:+251923476323">+251&nbsp;923&nbsp;476&nbsp;323</a></p>
-            <p>GitHub: <a href="https://github.com/helena0904" target="_blank" rel="noopener">github.com/helena0904</a></p>
-            <p>LinkedIn: <a href="https://www.linkedin.com/in/helen-tesfaye-45b02742a/" target="_blank" rel="noopener">linkedin.com/in/helen-tesfaye-45b02742a/</a></p>
-            <p><a href="files/cv.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr> (PDF)</a></p>
+            <div class="contact-links">
+                <p>Email: <a href="mailto:helentesfaye9421@gmail.com">helentesfaye9421@gmail.com</a></p>
+
+                <p>Phone: <a href="tel:+251923476323">+251&nbsp;923&nbsp;476&nbsp;323</a></p>
+
+                <p>GitHub: <a href="https://github.com/helena0904" target="_blank" rel="noopener">github.com/helena0904</a></p>
+
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/helen-tesfaye-45b02742a/" target="_blank" rel="noopener">linkedin.com/in/helen-tesfaye-45b02742a/</a></p>
+
+                <p><a href="files/cv.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr> (PDF)</a></p>
+            </div>
 
             <h3>Connect with me</h3>
             <img src="images/imgg.svg" alt="Connect with me: GitHub, LinkedIn and Email buttons" width="600" height="200" usemap="#connect-map">
