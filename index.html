@@ -94,105 +94,108 @@
 
         <section id="skills">
             <h2>Skills</h2>
-            <ul>
-                <li>Programming Languages
+
+            <div class="skills-grid">
+
+                <div>
                     <ul>
-                        <li>Python</li>
-                        <li>C++</li>
-                        <li>Java (learning)</li>
+                        <li>Programming Languages
+                            <ul>
+                                <li>Python</li>
+                                <li>C++</li>
+                                <li>Java (learning)</li>
+                            </ul>
+                        </li>
+                        <li>Web Development
+                            <ul>
+                                <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                                <li>CSS (learning)</li>
+                                <li>JavaScript (next)</li>
+                            </ul>
+                        </li>
+                        <li>Soft Skills
+                            <ul>
+                                <li>Teamwork</li>
+                                <li>Time management</li>
+                                <li>Communication</li>
+                                <li>Problem-solving</li>
+                                <li>Adaptability</li>
+                            </ul>
+                        </li>
                     </ul>
-                </li>
-                <li>Web Development
-                    <ul>
-                        <li><abbr title="HyperText Markup Language">HTML</abbr></li>
-                        <li>CSS (learning)</li>
-                        <li>JavaScript (next)</li>
-                    </ul>
-                </li>
-                <li>Soft Skills
-                    <ul>
-                        <li>Teamwork</li>
-                        <li>Time management</li>
-                        <li>Communication</li>
-                        <li>Problem-solving</li>
-                        <li>Adaptability</li>
-                    </ul>
-                </li>
-            </ul>
+                </div>
 
-            <h3>Skill Levels</h3>
+                <div>
+                    <h3>Skill Levels</h3>
 
-            <p class="skill-row">
-                <span>HTML</span>
-                <meter min="0" max="100" value="80">80%</meter>
-                <span>80%</span>
-            </p>
+                    <p>HTML <meter min="0" max="100" value="80">80%</meter> 80%</p>
+                    <p>Python <meter min="0" max="100" value="70">70%</meter> 70%</p>
+                    <p>JavaScript <meter min="0" max="100" low="30" high="70" optimum="90" value="20">20%</meter> 20%</p>
+                    <p>CSS <meter min="0" max="100" value="40">40%</meter> 40%</p>
 
-            <p class="skill-row">
-                <span>Python</span>
-                <meter min="0" max="100" value="70">70%</meter>
-                <span>70%</span>
-            </p>
+                    <canvas id="skillChart" width="300" height="150">
+                        Skill levels bar chart
+                    </canvas>
+                </div>
 
-            <p class="skill-row">
-                <span>JavaScript</span>
-                <meter min="0" max="100" low="30" high="70" optimum="90" value="20">20%</meter>
-                <span>20%</span>
-            </p>
+                <div>
+                    <h3>My Learning Roadmap</h3>
+                    <ol>
+                        <li>HTML structure and content</li>
+                        <li>CSS layout and design</li>
+                        <li>JavaScript and the DOM</li>
+                        <li>PHP and databases</li>
+                        <li>Deploy my portfolio online</li>
+                    </ol>
+                </div>
 
-            <p class="skill-row">
-                <span>CSS</span>
-                <meter min="0" max="100" value="40">40%</meter>
-                <span>40%</span>
-            </p>
+                <div>
+                    <h3>Tools I Use</h3>
+                    <dl>
+                        <dt>VS Code</dt>
+                        <dd>The code editor I use for every lab.</dd>
 
-            <canvas id="skillChart" width="300" height="150">
-                Skill levels bar chart
-            </canvas>
+                        <dt>Chrome DevTools</dt>
+                        <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
+
+                        <dt>Git and GitHub</dt>
+                        <dd>Saves versions of my code and shares my projects online.</dd>
+                    </dl>
+                </div>
+
+            </div>
         </section>
-
-        <h3>My Learning Roadmap</h3>
-        <ol>
-            <li>HTML structure and content</li>
-            <li>CSS layout and design</li>
-            <li>JavaScript and the DOM</li>
-            <li>PHP and databases</li>
-            <li>Deploy my portfolio online</li>
-        </ol>
-
-        <h3>Tools I Use</h3>
-        <dl>
-            <dt>VS Code</dt>
-            <dd>The code editor I use for every lab.</dd>
-            <dt>Chrome DevTools</dt>
-            <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
-            <dt>Git and GitHub</dt>
-            <dd>Saves versions of my code and shares my projects online.</dd>
-        </dl>
 
         <section id="projects">
             <h2>Projects</h2>
 
-            <article id="restaurant-project" class="card">
-                <h3>Restaurant Website</h3>
-                <p>A frontend website featuring a home page, menu, gallery, and contact section. Built with <strong>HTML and CSS</strong>.</p>
-                <img src="images/restaurant.png" alt="restaurant website" width="600" height="200">
-                <p><a href="https://github.com/helena0904/2h-restaurant.git" target="_blank" rel="noopener">View on GitHub</a></p>
-            </article>
+            <div class="project-grid">
 
-            <article id="tour-project" class="card">
-                <h3>Asash Tour</h3>
-                <p>A tour agency website showcasing Ethiopian travel destinations and tour services. Built with <strong>HTML and CSS</strong>.</p>
-                <img src="images/tour.png" alt="asash tour" width="600" height="200">
-            </article>
+                <article id="restaurant-project" class="card">
+                    <h3>Restaurant Website</h3>
+                    <p>A frontend website featuring a home page, menu, gallery, and contact section. Built with <strong>HTML and CSS</strong>.</p>
+                    <img class="screenshot" src="images/restaurant.png" alt="restaurant website" width="600" height="200">
+                    <p><a href="https://github.com/helena0904/2h-restaurant.git" target="_blank" rel="noopener">View on GitHub</a></p>
+                </article>
 
-            <article id="first-program" class="card">
+                <article id="tour-project" class="card">
+                    <h3>Asash Tour</h3>
+                    <p>A tour agency website showcasing Ethiopian travel destinations and tour services. Built with <strong>HTML and CSS</strong>.</p>
+                    <img class="screenshot" src="images/tour.png" alt="asash tour" width="600" height="200">
+                </article>
+
+            </div>
+
+            <article id="first-program">
                 <h3>My First Program</h3>
                 <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>. Later I wrote this loop:</p>
+
                 <pre><code>for i in range(3):
     print("Hello", i)
 </code></pre>
+
                 <p>In C++, the same idea looks like this:</p>
+
                 <pre><code>#include &lt;iostream&gt;
 using namespace std;
 
@@ -210,6 +213,7 @@ int main() {
 
         <section id="education">
             <h2>Education</h2>
+
             <h3>BSc in Software Engineering</h3>
             <p>
                 Addis Ababa Science and Technology University
@@ -306,6 +310,7 @@ int main() {
             </div>
 
             <h3>Connect with me</h3>
+
             <img src="images/imgg.svg" alt="Connect with me: GitHub, LinkedIn and Email buttons" width="600" height="200" usemap="#connect-map">
 
             <map name="connect-map">
@@ -315,6 +320,7 @@ int main() {
             </map>
 
             <h3>Where I study</h3>
+
             <iframe
                 src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d31534.823399077934!2d38.810084649999986!3d8.89326300000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2set!4v1793664716903!5m2!1sen!2set"
                 width="600"
@@ -329,15 +335,18 @@ int main() {
             <form action="thank-you.html" method="POST" enctype="multipart/form-data">
                 <fieldset>
                     <legend>Your Details</legend>
+
                     <label for="fullname">Full name:</label>
                     <input type="text" id="fullname" name="fullname" required>
                     <br><br>
+
                     <label for="email">Email:</label>
                     <input type="email" id="email" name="email" required>
                 </fieldset>
 
                 <fieldset>
                     <legend>Project Details</legend>
+
                     <label for="phone">Phone (optional):</label>
                     <input type="text" id="phone" name="phone"
                         pattern="0[79][0-9]{8}"
@@ -345,8 +354,10 @@ int main() {
                     <br><br>
 
                     <p>Preferred contact method:</p>
+
                     <input type="radio" id="by-email" name="contact-method" value="email" checked>
                     <label for="by-email">Email</label>
+
                     <input type="radio" id="by-phone" name="contact-method" value="phone">
                     <label for="by-phone">Phone</label>
                     <br><br>
@@ -373,6 +384,7 @@ int main() {
 
                 <fieldset>
                     <legend>Your Message</legend>
+
                     <label for="reason">Reason for contacting me:</label>
                     <select id="reason" name="reason" required>
                         <option value="internship">Internship offer</option>
@@ -390,6 +402,7 @@ int main() {
                 </fieldset>
 
                 <br>
+
                 <button type="submit" class="btn">Send Message</button>
                 <button type="reset" class="btn btn-secondary">Clear</button>
             </form>
@@ -399,6 +412,7 @@ int main() {
     <footer>
         <p>&copy; 2026 Helen Tesfaye. All rights reserved.</p>
         <p>Last updated: <time datetime="2026-11-03">3 November 2026</time></p>
+
         <p>
             <a href="#top">Back to top</a>
             <a href="projects.html">All Projects</a>
